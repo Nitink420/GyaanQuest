@@ -1,0 +1,8 @@
+{
+  "name": "GyaanQuest",
+  "description": "Gamified AI-powered educational adventure platform for Classes 6-10 across India — Learn, Play, Grow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
